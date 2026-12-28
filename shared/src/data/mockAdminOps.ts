@@ -1,0 +1,72 @@
+import type { ModelRegistryItem, SystemConfig } from '@shared/types/rbac';
+
+const daysAgo = (days: number): string => new Date(Date.now() - days * 86_400_000).toISOString();
+
+export const mockModelRegistry: ModelRegistryItem[] = [
+  {
+    id: 'MDL-XGB-301',
+    name: 'XGBoost',
+    version: 'xgb-v3.0.1',
+    stage: 'production',
+    trafficPercent: 100,
+    inferenceMs: 1.6,
+    artifactSizeMb: 18.4,
+    lastDeployed: daysAgo(2),
+    datasetVersion: 'tx-2026.12',
+    owner: 'David Morales',
+    autoRollbackEnabled: true,
+  },
+  {
+    id: 'MDL-RF-210',
+    name: 'Random Forest',
+    version: 'rf-v2.1.0',
+    stage: 'shadow',
+    trafficPercent: 0,
+    inferenceMs: 3.8,
+    artifactSizeMb: 64.2,
+    lastDeployed: daysAgo(4),
+    datasetVersion: 'tx-2026.12',
+    owner: 'David Morales',
+    autoRollbackEnabled: true,
+  },
+  {
+    id: 'MDL-LR-142',
+    name: 'Logistic Regression',
+    version: 'lr-v1.4.2',
+    stage: 'staging',
+    trafficPercent: 0,
+    inferenceMs: 0.4,
+    artifactSizeMb: 1.2,
+    lastDeployed: daysAgo(6),
+    datasetVersion: 'tx-2026.12',
+    owner: 'Elena Vance',
+    autoRollbackEnabled: false,
+  },
+  {
+    id: 'MDL-IF-130',
+    name: 'Isolation Forest',
+    version: 'iforest-v1.3.0',
+    stage: 'production',
+    trafficPercent: 100,
+    inferenceMs: 2.1,
+    artifactSizeMb: 29.6,
+    lastDeployed: daysAgo(3),
+    datasetVersion: 'tx-2026.12-unlabeled',
+    owner: 'David Morales',
+    autoRollbackEnabled: true,
+  },
+];
+
+export const defaultSystemConfig: SystemConfig = {
+  apiBaseUrl: import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000',
+  apiRateLimitPerMin: 1200,
+  webhookUrl: 'https://hooks.internal.fraudshield.ai/v1/alerts',
+  webhookEnabled: true,
+  strictRbacEnforcement: true,
+  sessionTimeoutMin: 60,
+  auditRetentionDays: 365,
+  autoBlockEnabled: true,
+  realtimeScoringEnabled: true,
+  maintenanceMode: false,
+  defaultTransactionDisposition: 'under_review',
+};
