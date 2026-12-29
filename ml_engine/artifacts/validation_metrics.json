@@ -1,0 +1,29 @@
+[
+  {
+    "model": "logistic_regression",
+    "precision_at_0.50": 0.06413124533929904,
+    "recall_at_0.50": 0.8775510204081632,
+    "f1_at_0.50": 0.11952744961779013,
+    "average_precision_pr_auc": 0.6858393374763166,
+    "roc_auc": 0.9806087815074327,
+    "artifact": "logistic_regression.joblib"
+  },
+  {
+    "model": "random_forest",
+    "precision_at_0.50": 0.9315068493150684,
+    "recall_at_0.50": 0.6938775510204082,
+    "f1_at_0.50": 0.7953216374269005,
+    "average_precision_pr_auc": 0.7976235861091001,
+    "roc_auc": 0.9462717767408743,
+    "artifact": "random_forest.joblib"
+  },
+  {
+    "model": "xgboost",
+    "precision_at_0.50": 0.6090225563909775,
+    "recall_at_0.50": 0.826530612244898,
+    "f1_at_0.50": 0.7012987012987013,
+    "average_precision_pr_auc": 0.8007336640297619,
+    "roc_auc": 0.9826051659430632,
+    "artifact": "xgboost.joblib"
+  }
+]

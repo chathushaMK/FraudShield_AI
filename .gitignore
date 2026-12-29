@@ -8,3 +8,10 @@ dist-ssr
 .idea
 .vscode/*
 !.vscode/extensions.json
+
+# Python / ML Engine
+ml_engine/venv/
+ml_engine/data/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/

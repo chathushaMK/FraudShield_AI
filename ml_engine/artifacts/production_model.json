@@ -1,0 +1,62 @@
+{
+  "modelKey": "xgboost",
+  "modelName": "XGBoost",
+  "version": "xgb-v1.0.0",
+  "artifact": "xgboost.joblib",
+  "threshold": 0.960912,
+  "selectionCriterion": "Highest validation PR-AUC (average precision) with F1-optimal threshold tuned strictly on validation data.",
+  "featureColumns": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "validationMetrics": {
+    "precision": 0.892857,
+    "recall": 0.765306,
+    "f1": 0.824176,
+    "rocAuc": 0.982605,
+    "prAuc": 0.800734
+  },
+  "testMetrics": {
+    "precision": 0.929412,
+    "recall": 0.79798,
+    "f1": 0.858696,
+    "rocAuc": 0.975834,
+    "prAuc": 0.854898
+  },
+  "testConfusionMatrix": {
+    "tn": 56857,
+    "fp": 6,
+    "fn": 20,
+    "tp": 79
+  },
+  "inferenceMs": 9.33,
+  "selectedAt": "2026-12-29T05:03:22.254803+00:00"
+}
