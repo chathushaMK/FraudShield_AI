@@ -1,0 +1,4 @@
+model,display_name,tuned_threshold,val_f1_at_0.50,val_f1_tuned,val_pr_auc,test_precision,test_recall,test_f1,test_pr_auc,test_roc_auc,tn,fp,fn,tp,inference_ms,artifact
+random_forest,Random Forest,0.265,0.795322,0.846154,0.797624,0.920455,0.818182,0.86631,0.87537,0.952794,56856,7,18,81,76.54,random_forest.joblib
+xgboost,XGBoost,0.960912,0.701299,0.824176,0.800734,0.929412,0.79798,0.858696,0.854898,0.975834,56857,6,20,79,9.33,xgboost.joblib
+logistic_regression,Logistic Regression,0.9999999980334442,0.119527,0.804348,0.685839,0.886364,0.787879,0.834225,0.757532,0.966117,56853,10,21,78,6.93,logistic_regression.joblib
