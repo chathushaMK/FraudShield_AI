@@ -9,9 +9,12 @@ dist-ssr
 .vscode/*
 !.vscode/extensions.json
 
-# Python / ML Engine
+# Python / ML Engine / Backend
 ml_engine/venv/
 ml_engine/data/
+ml_engine/artifacts/*.joblib
+backend/*.db
+backend/.env
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
